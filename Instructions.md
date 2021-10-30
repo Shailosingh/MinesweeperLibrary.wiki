@@ -1,3 +1,8 @@
+# Bringing in the library
+To add the MinesweeperLibrary, simply search for it in the NuGet manager, installing and then type in your using statements:
+
+`using MinesweeperLibrary;` 
+
 # Getting Started
 ### Setting up the board
 Every interaction with the game shall happen through simple uses of the public functions in the Board object, so first, you want to set up the board. That is done by taking the number of Rows and Columns you want for the board and the number of bombs to be placed on the board. Keep in mind that the bounds are 1<=rowCount<=50, 4<=colCount<=50 and 1<=bombNumber<=(rowCount*colCount-1). The inputs of the constructor should be ints and if they are out of their proper ranges, they will default to their min or max values respectively. The board is declared like below:
