@@ -114,3 +114,38 @@ int row: Row index selected
 int col: Column index selected
 ### Returns
 True if the coordinate is valid, false if not
+
+# Readonly Properties
+In Version 1.0.3, I turned some of the internal private datafields into read-only properties. This allows the user to access these values for their convenience without having to go through a getter but, still maintain safety by ensuring they cannot be directly edited.
+
+## uint MIN_ROWS
+###Description:
+The minimum amount of rows a game board must have
+
+## uint MAX_ROWS
+###Description:
+The maximum amount of rows a game board must have
+
+## uint MIN_COLS
+###Description:
+The minimum amount of columns a game board must have
+
+## uint MAX_COLS
+###Description:
+The maximum amount of columns a game board must have
+
+##bool IsHeldDown
+###Description:
+True when someone is holding down both mouse buttons on a square
+
+##uint NumberOfColumns
+###Description:
+The number of columns the current minesweeper instance has
+
+##uint NumberOfRows
+###Description:
+The number of rows the current minesweeper instance has
+
+##uint RemainingFlags
+###Description:
+The number of remaining flags the user has. It will go into the negatives if the user uses more flags than there are bombs (false flagging).
