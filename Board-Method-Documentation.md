@@ -119,19 +119,19 @@ True if the coordinate is valid, false if not
 In Version 1.0.3, I turned some of the internal private datafields into read-only properties. This allows the user to access these values for their convenience without having to go through a getter but, still maintain safety by ensuring they cannot be directly edited.
 
 ## uint MIN_ROWS
-###Description:
+### Description:
 The minimum amount of rows a game board must have
 
 ## uint MAX_ROWS
-###Description:
+### Description:
 The maximum amount of rows a game board must have
 
 ## uint MIN_COLS
-###Description:
+### Description:
 The minimum amount of columns a game board must have
 
 ## uint MAX_COLS
-###Description:
+### Description:
 The maximum amount of columns a game board must have
 
 ## bool IsHeldDown
