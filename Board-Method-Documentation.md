@@ -134,18 +134,18 @@ The minimum amount of columns a game board must have
 ###Description:
 The maximum amount of columns a game board must have
 
-##bool IsHeldDown
-###Description:
+## bool IsHeldDown
+### Description:
 True when someone is holding down both mouse buttons on a square
 
-##uint NumberOfColumns
-###Description:
+## uint NumberOfColumns
+### Description:
 The number of columns the current minesweeper instance has
 
-##uint NumberOfRows
-###Description:
+## uint NumberOfRows
+### Description:
 The number of rows the current minesweeper instance has
 
-##int RemainingFlags
-###Description:
+## int RemainingFlags
+### Description:
 The number of remaining flags the user has. It will go into the negatives if the user uses more flags than there are bombs (false flagging).
