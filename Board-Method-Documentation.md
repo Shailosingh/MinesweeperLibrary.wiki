@@ -146,6 +146,6 @@ The number of columns the current minesweeper instance has
 ###Description:
 The number of rows the current minesweeper instance has
 
-##uint RemainingFlags
+##int RemainingFlags
 ###Description:
 The number of remaining flags the user has. It will go into the negatives if the user uses more flags than there are bombs (false flagging).
