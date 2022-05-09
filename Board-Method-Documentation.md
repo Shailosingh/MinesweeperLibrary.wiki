@@ -29,6 +29,14 @@ int row: Row index selected
 
 int col: Column index selected
 
+## BothClickHoldDownCancel(int row, int col)
+### Description:
+Handles the cancellation of the holding down both left and right mouse button event. This will unhighlight the squares and release the board.
+### Parameters:
+int row: Row index selected
+
+int col: Column index selected
+
 ## BothClickRelease(int row, int col)
 ### Description:
 Handles releasing both left and right mouse button event. This will remove the highlight of every highlighted cell. If a visible cell was being held down and the number of bombs around the cell is equal to the number of flags, then click all the other cells around it.
